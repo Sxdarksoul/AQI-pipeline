@@ -1,31 +1,31 @@
 city,state,station,latitude,longitude,CITY_AQI,pm25,pm10,no2,o3,co,so2,HEALTH_RISK_TIER,last_update,fetched_at
-Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,212.0,212.0,147.0,21.9,1.2,7.5,6.2,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Bhubaneswar,Odisha,"District radiation station, Lhasa (拉萨区辐射站)",20.2961,85.8245,46.0,46.0,30.0,16.5,19.5,5.5,3.6,Good,2026-12-06 09:00:00,2026-12-06 02:25:24
-Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,236.0,236.0,161.0,9.6,3.7,15.0,0.5,Poor,2026-12-06 04:00:00,2026-12-06 02:25:24
-Chennai,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",13.0827,80.2707,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,219.0,219.0,143.0,6.9,0.9,13.9,0.9,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,287.0,287.0,181.0,56.4,0.6,24.4,5.8,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,33.0,13.0,10.0,5.1,32.5,1.0,3.1,Good,2026-12-06 09:00:00,2026-12-06 02:25:24
-Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,212.0,212.0,147.0,21.9,1.2,7.5,6.2,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Kanpur,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.4499,80.3319,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Kolkata,West Bengal,"District radiation station, Lhasa (拉萨区辐射站)",22.5726,88.3639,46.0,46.0,30.0,16.5,19.5,5.5,3.6,Good,2026-12-06 09:00:00,2026-12-06 02:25:24
-Lucknow,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.8467,80.9462,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,212.0,212.0,147.0,21.9,1.2,7.5,6.2,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,328.0,328.0,192.0,36.8,1.2,43.0,13.1,Very Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,371.0,371.0,319.0,22.9,1.5,21.3,4.3,Very Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Patna,Bihar,"District radiation station, Lhasa (拉萨区辐射站)",25.5941,85.1376,46.0,46.0,30.0,16.5,19.5,5.5,3.6,Good,2026-12-06 09:00:00,2026-12-06 02:25:24
-Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,212.0,212.0,147.0,21.9,1.2,7.5,6.2,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Ranchi,Jharkhand,"District radiation station, Lhasa (拉萨区辐射站)",23.3441,85.3096,46.0,46.0,30.0,16.5,19.5,5.5,3.6,Good,2026-12-06 09:00:00,2026-12-06 02:25:24
-Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,236.0,236.0,161.0,9.6,3.7,15.0,0.5,Poor,2026-12-06 04:00:00,2026-12-06 02:25:24
-Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,212.0,212.0,147.0,21.9,1.2,7.5,6.2,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Thiruvananthapuram,Kerala,"Indrapuri, Indonesia",8.5241,76.9366,18.0,18.0,64.0,2.6,12.4,4.1,3.3,Good,2026-12-06 06:00:00,2026-12-06 02:25:24
-Varanasi,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",25.3176,82.9739,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
-Visakhapatnam,Andhra Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.6868,83.2185,217.0,217.0,143.0,33.2,2.0,12.7,3.7,Poor,2026-12-06 06:00:00,2026-12-06 02:25:24
+Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,178.0,178.0,110.0,17.0,14.2,4.6,7.2,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Bhubaneswar,Odisha,"District radiation station, Lhasa (拉萨区辐射站)",20.2961,85.8245,70.0,70.0,53.0,11.5,25.2,4.6,3.1,Satisfactory,2026-12-06 19:00:00,2026-12-06 12:08:01
+Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,181.0,181.0,117.0,7.3,10.2,13.0,1.9,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Chennai,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",13.0827,80.2707,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,181.0,181.0,114.0,5.8,7.4,8.2,1.3,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,185.0,185.0,113.0,31.8,18.0,12.7,4.2,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,61.0,61.0,40.0,3.2,31.7,1.0,3.1,Satisfactory,2026-12-06 19:00:00,2026-12-06 12:08:01
+Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,178.0,178.0,110.0,17.0,14.2,4.6,7.2,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Kanpur,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.4499,80.3319,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Kolkata,West Bengal,"District radiation station, Lhasa (拉萨区辐射站)",22.5726,88.3639,70.0,70.0,53.0,11.5,25.2,4.6,3.1,Satisfactory,2026-12-06 19:00:00,2026-12-06 12:08:01
+Lucknow,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.8467,80.9462,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,178.0,178.0,110.0,17.0,14.2,4.6,7.2,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,183.0,183.0,109.0,47.6,24.7,32.6,14.0,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,182.0,182.0,115.0,17.2,15.1,8.5,5.5,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Patna,Bihar,"District radiation station, Lhasa (拉萨区辐射站)",25.5941,85.1376,70.0,70.0,53.0,11.5,25.2,4.6,3.1,Satisfactory,2026-12-06 19:00:00,2026-12-06 12:08:01
+Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,178.0,178.0,110.0,17.0,14.2,4.6,7.2,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Ranchi,Jharkhand,"District radiation station, Lhasa (拉萨区辐射站)",23.3441,85.3096,70.0,70.0,53.0,11.5,25.2,4.6,3.1,Satisfactory,2026-12-06 19:00:00,2026-12-06 12:08:01
+Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,181.0,181.0,117.0,7.3,10.2,13.0,1.9,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,178.0,178.0,110.0,17.0,14.2,4.6,7.2,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Thiruvananthapuram,Kerala,"Indrapuri, Indonesia",8.5241,76.9366,48.0,48.0,64.0,2.6,12.4,4.1,3.3,Good,2026-12-06 15:00:00,2026-12-06 12:08:01
+Varanasi,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",25.3176,82.9739,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
+Visakhapatnam,Andhra Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.6868,83.2185,188.0,188.0,114.0,18.2,22.5,10.0,5.7,Moderate,2026-12-06 17:00:00,2026-12-06 12:08:01
