@@ -1,31 +1,31 @@
 city,state,station,latitude,longitude,CITY_AQI,pm25,pm10,no2,o3,co,so2,HEALTH_RISK_TIER,last_update,fetched_at
-Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,165.0,165.0,93.0,14.5,3.0,4.3,0.6,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Bhubaneswar,Odisha,"District radiation station, Lhasa (拉萨区辐射站)",20.2961,85.8245,129.0,129.0,115.0,12.8,19.5,5.5,4.1,Moderate,2026-12-12 12:00:00,2026-12-12 05:56:42
-Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,157.0,157.0,90.0,11.1,6.9,11.5,0.3,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Chennai,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",13.0827,80.2707,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,157.0,157.0,81.0,8.2,1.1,7.3,1.8,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,174.0,174.0,103.0,15.7,3.3,12.7,1.8,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,152.0,152.0,119.0,9.6,18.7,5.5,3.6,Moderate,2026-12-12 12:00:00,2026-12-12 05:56:42
-Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,165.0,165.0,93.0,14.5,3.0,4.3,0.6,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Kanpur,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.4499,80.3319,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Kolkata,West Bengal,"District radiation station, Lhasa (拉萨区辐射站)",22.5726,88.3639,129.0,129.0,115.0,12.8,19.5,5.5,4.1,Moderate,2026-12-12 12:00:00,2026-12-12 05:56:42
-Lucknow,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.8467,80.9462,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,165.0,165.0,93.0,14.5,3.0,4.3,0.6,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,174.0,174.0,95.0,55.7,5.5,30.5,8.6,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,178.0,178.0,106.0,17.5,2.3,9.4,3.8,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Patna,Bihar,"District radiation station, Lhasa (拉萨区辐射站)",25.5941,85.1376,129.0,129.0,115.0,12.8,19.5,5.5,4.1,Moderate,2026-12-12 12:00:00,2026-12-12 05:56:42
-Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,165.0,165.0,93.0,14.5,3.0,4.3,0.6,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Ranchi,Jharkhand,"District radiation station, Lhasa (拉萨区辐射站)",23.3441,85.3096,129.0,129.0,115.0,12.8,19.5,5.5,4.1,Moderate,2026-12-12 12:00:00,2026-12-12 05:56:42
-Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,157.0,157.0,90.0,11.1,6.9,11.5,0.3,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,165.0,165.0,93.0,14.5,3.0,4.3,0.6,Moderate,2026-12-12 11:00:00,2026-12-12 05:56:42
-Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Varanasi,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",25.3176,82.9739,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
-Visakhapatnam,Andhra Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.6868,83.2185,164.0,164.0,87.0,10.4,1.8,9.1,4.2,Moderate,2026-12-12 10:00:00,2026-12-12 05:56:42
+Agra,Uttar Pradesh,"Manoharpur, Agra, India",27.1767,78.0081,163.0,163.0,109.0,11.4,2.3,2.9,13.0,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Ahmedabad,Gujarat,"Maninagar, Ahmedabad, India",23.0225,72.5714,173.0,173.0,114.0,13.0,12.3,9.5,24.2,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+Bengaluru,Karnataka,"Jayanagar 5th Block, Bengaluru, India",12.9716,77.5946,171.0,171.0,97.0,8.9,10.4,1.5,8.6,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Bhopal,Madhya Pradesh,"T T Nagar, Bhopal, India",23.2599,77.4126,155.0,155.0,91.0,14.9,18.0,7.3,8.7,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Bhubaneswar,Odisha,"Talcher Coalfields, Talcher, India",20.2961,85.8245,158.0,158.0,90.0,9.6,11.1,5.5,12.2,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+Chandigarh,Chandigarh,"Sector 22, Chandigarh, India",30.7333,76.7794,122.0,122.0,52.0,9.1,11.3,14.8,2.4,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Chennai,Tamil Nadu,"Kodungaiyur, Chennai, Chennai, India",13.0827,80.2707,165.0,165.0,112.0,4.7,12.2,10.0,2.8,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Coimbatore,Tamil Nadu,"SIDCO Kurichi, Coimbatore, India",11.0168,76.9558,9.0,110.0,37.0,8.3,7.9,5.0,8.9,Good,2026-12-12 22:00:00,2026-12-12 22:24:44
+Dehradun,Uttarakhand,"Doon University, Dehradun, India",30.3165,78.0322,152.0,152.0,53.0,12.9,3.0,6.4,1.2,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Gurugram,Haryana,"Sector-51, Gurugram, India",28.4595,77.0266,105.0,105.0,58.0,16.2,5.1,12.3,2.6,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Guwahati,Assam,"Railway Colony, Guwahati, India",26.1445,91.7362,300.0,300.0,307.0,9.6,6.5,20.7,11.0,Poor,2026-12-12 21:00:00,2026-12-12 22:24:44
+Hyderabad,Telangana,"Sanathnagar, Hyderabad, India",17.385,78.4867,167.0,167.0,87.0,2.8,6.5,6.3,4.1,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+Indore,Madhya Pradesh,"Chhoti Gwaltoli, Indore, India",22.7196,75.8577,95.0,95.0,78.0,32.7,9.8,44.1,5.9,Satisfactory,2026-12-12 22:00:00,2026-12-12 22:24:44
+Jaipur,Rajasthan,"Adarsh Nagar, Jaipur, India",26.9124,75.7873,159.0,159.0,75.0,20.3,12.0,9.4,8.5,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+Kanpur,Uttar Pradesh,"Nehru Nagar, Kanpur, India",26.4499,80.3319,170.0,170.0,92.0,19.7,0.9,3.0,3.3,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+Kolkata,West Bengal,"Bidhannagar, Kolkata, India",22.5726,88.3639,165.0,165.0,93.0,7.8,8.5,25.0,2.8,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Lucknow,Uttar Pradesh,"Gomti Nagar, Lucknow, India",26.8467,80.9462,193.0,193.0,113.0,2.7,12.1,5.9,5.1,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Mumbai,Maharashtra,"Deonar, Mumbai, India",19.076,72.8777,167.0,167.0,102.0,26.6,3.7,22.0,2.5,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Nagpur,Maharashtra,"Civil Lines, Nagpur, India",21.1458,79.0882,178.0,178.0,115.0,18.4,2.0,20.7,14.1,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,169.0,169.0,101.0,42.9,6.6,29.0,8.0,Moderate,2026-12-13 03:00:00,2026-12-12 22:24:44
+Noida,Uttar Pradesh,"Sector - 62, Noida, UP, India",28.5355,77.391,155.0,155.0,79.0,17.2,9.6,20.2,3.8,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
+Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,64.0,64.0,42.0,10.5,10.7,4.2,1.6,Satisfactory,2026-12-12 21:00:00,2026-12-12 22:24:44
+Patna,Bihar,"Samanpura, Patna, India",25.5941,85.1376,154.0,154.0,91.0,4.5,15.2,6.9,1.1,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Pune,Maharashtra,"Khadakpada, Kalyan, India",18.5204,73.8567,135.0,135.0,72.0,13.6,3.3,4.3,0.1,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Ranchi,Jharkhand,"Tata Stadium, Jorapokhar, India",23.3441,85.3096,168.0,168.0,145.0,2.9,8.6,7.1,8.5,Moderate,2026-12-12 23:00:00,2026-12-12 22:24:44
+Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,173.0,173.0,109.0,0.9,8.2,8.8,10.2,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Surat,Gujarat,"GIDC, Ankleshwar, India",21.1702,72.8311,99.0,99.0,68.0,8.2,19.3,24.0,1.7,Satisfactory,2026-12-12 22:00:00,2026-12-12 22:24:44
+Thiruvananthapuram,Kerala,"Plammoodu, Thiruvananthapuram, India",8.5241,76.9366,78.0,78.0,64.0,1.5,8.3,4.8,6.5,Satisfactory,2026-12-13 00:00:00,2026-12-12 22:24:44
+Varanasi,Uttar Pradesh,"Maldahiya, Varanasi, India",25.3176,82.9739,169.0,169.0,127.0,5.4,3.3,19.4,12.0,Moderate,2026-12-12 22:00:00,2026-12-12 22:24:44
+Visakhapatnam,Andhra Pradesh,"GVM Corporation, Visakhapatnam, India",17.6868,83.2185,187.0,187.0,148.0,23.5,0.1,2.1,8.9,Moderate,2026-12-13 00:00:00,2026-12-12 22:24:44
