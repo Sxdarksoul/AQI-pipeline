@@ -26302,3 +26302,23 @@ id,city,state,station,latitude,longitude,aqi,pm25,pm10,no2,o3,co,so2,last_update
 28751,Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,353.0,282.0,353.0,24.0,1.3,,28.1,2026-12-19 20:00:00,2026-12-19 18:32:14,Very Poor
 28752,Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,64.0,64.0,42.0,10.4,10.8,,1.6,2026-12-19 20:00:00,2026-12-19 18:32:14,Satisfactory
 28753,New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,393.0,393.0,309.0,14.5,1.6,62.8,5.3,2026-12-20 02:00:00,2026-12-19 22:15:54,Very Poor
+28784,Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,252.0,252.0,168.0,21.5,0.8,16.0,2.0,2026-12-20 05:00:00,2026-12-20 01:09:02,Poor
+28785,Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,257.0,257.0,173.0,21.1,1.4,17.2,2.5,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28786,Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28787,Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,227.0,227.0,154.0,13.7,0.7,5.7,4.2,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28788,Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,194.0,194.0,128.0,14.3,1.6,5.5,3.1,2026-12-20 04:00:00,2026-12-20 01:09:02,Moderate
+28789,Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,194.0,194.0,128.0,14.3,1.6,5.5,3.1,2026-12-20 04:00:00,2026-12-20 01:09:02,Moderate
+28790,Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,194.0,194.0,128.0,14.3,1.6,5.5,3.1,2026-12-20 04:00:00,2026-12-20 01:09:02,Moderate
+28791,Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,194.0,194.0,128.0,14.3,1.6,5.5,3.1,2026-12-20 04:00:00,2026-12-20 01:09:02,Moderate
+28792,Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,194.0,194.0,128.0,14.3,1.6,5.5,3.1,2026-12-20 04:00:00,2026-12-20 01:09:02,Moderate
+28793,Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28794,Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28795,Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28796,Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28797,Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28798,Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,216.0,216.0,179.0,9.7,0.8,9.6,1.0,2026-12-20 03:00:00,2026-12-20 01:09:02,Poor
+28799,Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28800,Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28801,Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,55.0,55.0,15.0,12.8,13.9,4.6,5.6,2026-12-20 08:00:00,2026-12-20 01:09:02,Satisfactory
+28802,Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,227.0,227.0,154.0,13.7,0.7,5.7,4.2,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
+28803,Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,250.0,250.0,161.0,14.5,2.2,13.2,4.8,2026-12-20 06:00:00,2026-12-20 01:09:02,Poor
