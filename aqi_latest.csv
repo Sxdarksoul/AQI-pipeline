@@ -1,7 +1,7 @@
 city,state,station,latitude,longitude,CITY_AQI,pm25,pm10,no2,o3,co,so2,HEALTH_RISK_TIER,last_update,fetched_at
 Agra,Uttar Pradesh,"Sanjay Palace, Agra, India",27.1767,78.0081,212.0,212.0,154.0,11.4,3.0,13.2,8.1,Poor,2026-12-21 00:00:00,2026-12-20 22:31:31
 Ahmedabad,Gujarat,"Gyaspur, Ahmedabad, India",23.0225,72.5714,379.0,206.0,379.0,48.9,1.8,5.5,59.9,Very Poor,2026-12-21 00:00:00,2026-12-20 22:31:31
-Bengaluru,Karnataka,"Jayanagar 5th Block, Bengaluru, India",12.9716,77.5946,162.0,162.0,70.0,7.8,14.6,13.2,8.6,Moderate,2026-12-20 23:00:00,2026-12-20 22:31:31
+Bengaluru,Karnataka,"Hombegowda Nagar, Bengaluru, India",12.9716,77.5946,83.0,163.0,83.0,15.0,21.7,13.2,8.8,Satisfactory,2026-12-21 00:00:00,2026-12-21 02:16:53
 Bhopal,Madhya Pradesh,"Paryavaran Parisar, Bhopal, India",23.2599,77.4126,252.0,252.0,174.0,28.7,0.4,13.2,2.7,Poor,2026-12-21 00:00:00,2026-12-20 22:31:31
 Bhubaneswar,Odisha,"Talcher Coalfields, Talcher, India",20.2961,85.8245,165.0,165.0,160.0,21.1,9.2,5.5,14.3,Moderate,2026-12-21 00:00:00,2026-12-20 22:31:31
 Chandigarh,Chandigarh,"Sector 22, Chandigarh, India",30.7333,76.7794,202.0,202.0,128.0,23.5,2.3,5.7,2.4,Poor,2026-12-21 00:00:00,2026-12-20 22:31:31
@@ -18,7 +18,7 @@ Kolkata,West Bengal,"Jadavpur, Kolkata, India",22.5726,88.3639,177.0,177.0,130.0
 Lucknow,Uttar Pradesh,"Talkatora, Lucknow, India",26.8467,80.9462,272.0,272.0,190.0,18.5,10.5,6.0,10.0,Poor,2026-12-21 00:00:00,2026-12-20 22:31:31
 Mumbai,Maharashtra,"Kurla, Mumbai, India",19.076,72.8777,160.0,160.0,106.0,0.5,12.0,5.5,16.0,Moderate,2026-12-21 00:00:00,2026-12-20 22:31:31
 Nagpur,Maharashtra,"Civil Lines, Nagpur, India",21.1458,79.0882,189.0,189.0,145.0,9.0,2.1,13.2,12.0,Moderate,2026-12-21 00:00:00,2026-12-20 22:31:31
-New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,309.0,309.0,186.0,27.9,1.5,80.0,0.8,Very Poor,2026-12-21 03:00:00,2026-12-20 22:31:31
+New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,374.0,374.0,285.0,27.9,1.7,74.0,2.0,Very Poor,2026-12-21 07:00:00,2026-12-21 02:16:53
 Noida,Uttar Pradesh,"Sector - 62, Noida, UP, India",28.5355,77.391,353.0,353.0,245.0,16.3,4.5,17.2,10.7,Very Poor,2026-12-21 00:00:00,2026-12-20 22:31:31
 Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,65.0,65.0,42.0,10.2,10.9,13.2,1.6,Satisfactory,2026-12-21 00:00:00,2026-12-20 22:31:31
 Patna,Bihar,"Muradpur, Patna, India",25.5941,85.1376,193.0,193.0,157.0,4.5,6.0,6.9,5.1,Moderate,2026-12-21 00:00:00,2026-12-20 22:31:31

@@ -26441,3 +26441,5 @@ id,city,state,station,latitude,longitude,aqi,pm25,pm10,no2,o3,co,so2,last_update
 28921,Guwahati,Assam,"Pan Bazaar, Guwahati, India",26.1445,91.7362,173.0,173.0,110.0,0.6,4.4,,26.6,2026-12-21 00:00:00,2026-12-20 22:31:31,Moderate
 28922,Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,193.0,193.0,147.0,12.3,6.2,,32.2,2026-12-21 00:00:00,2026-12-20 22:31:31,Moderate
 28923,Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,65.0,65.0,42.0,10.2,10.9,,1.6,2026-12-21 00:00:00,2026-12-20 22:31:31,Satisfactory
+28924,New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,374.0,374.0,285.0,27.9,1.7,74.0,2.0,2026-12-21 07:00:00,2026-12-21 02:16:53,Very Poor
+28941,Bengaluru,Karnataka,"Hombegowda Nagar, Bengaluru, India",12.9716,77.5946,83.0,163.0,83.0,15.0,21.7,,8.8,2026-12-21 00:00:00,2026-12-21 02:16:53,Satisfactory
