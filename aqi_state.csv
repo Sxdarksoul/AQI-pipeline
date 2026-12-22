@@ -1,21 +1,21 @@
 state,STATE_AQI,cities,HEALTH_RISK_TIER
-Andhra Pradesh,160.0,1,Moderate
-Assam,132.0,1,Moderate
+Andhra Pradesh,156.0,1,Moderate
+Assam,229.0,1,Poor
 Bihar,193.0,1,Moderate
-Chandigarh,154.0,1,Moderate
-Delhi,192.0,1,Moderate
-Gujarat,169.0,2,Moderate
-Haryana,155.0,1,Moderate
-Himachal Pradesh,222.0,1,Poor
-Jharkhand,5.0,1,Good
-Karnataka,151.0,1,Moderate
-Kerala,87.0,1,Satisfactory
-Madhya Pradesh,152.0,2,Moderate
-Maharashtra,178.0,3,Moderate
-Odisha,366.0,1,Very Poor
-Rajasthan,167.0,1,Moderate
-Tamil Nadu,155.0,3,Moderate
-Telangana,156.0,1,Moderate
-Uttar Pradesh,832.0,5,Severe
-Uttarakhand,86.0,1,Satisfactory
-West Bengal,164.0,1,Moderate
+Chandigarh,155.0,1,Moderate
+Delhi,218.0,1,Poor
+Gujarat,171.0,2,Moderate
+Haryana,154.0,1,Moderate
+Himachal Pradesh,161.0,1,Moderate
+Jharkhand,116.0,1,Moderate
+Karnataka,114.0,1,Moderate
+Kerala,82.0,1,Satisfactory
+Madhya Pradesh,122.0,2,Moderate
+Maharashtra,168.0,3,Moderate
+Odisha,160.0,1,Moderate
+Rajasthan,158.0,1,Moderate
+Tamil Nadu,168.0,3,Moderate
+Telangana,158.0,1,Moderate
+Uttar Pradesh,334.0,5,Very Poor
+Uttarakhand,147.0,1,Moderate
+West Bengal,153.0,1,Moderate
