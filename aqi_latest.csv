@@ -1,31 +1,31 @@
 city,state,station,latitude,longitude,CITY_AQI,pm25,pm10,no2,o3,co,so2,HEALTH_RISK_TIER,last_update,fetched_at
-Agra,Uttar Pradesh,"Sanjay Palace, Agra, India",27.1767,78.0081,179.0,179.0,122.0,10.2,1.9,13.2,7.9,Moderate,2026-12-22 23:00:00,2026-12-22 22:07:30
-Ahmedabad,Gujarat,"Maninagar, Ahmedabad, India",23.0225,72.5714,174.0,174.0,101.0,9.2,7.5,5.5,13.4,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Bengaluru,Karnataka,"Jayanagar 5th Block, Bengaluru, India",12.9716,77.5946,165.0,165.0,82.0,6.2,21.8,13.2,4.6,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Bhopal,Madhya Pradesh,"Paryavaran Parisar, Bhopal, India",23.2599,77.4126,188.0,188.0,147.0,31.4,1.0,13.2,2.2,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Bhubaneswar,Odisha,"Talcher Coalfields, Talcher, India",20.2961,85.8245,175.0,175.0,158.0,22.4,11.2,5.5,16.9,Moderate,2026-12-22 23:00:00,2026-12-22 22:07:30
-Chandigarh,Chandigarh,"Sector-25, Chandigarh, India",30.7333,76.7794,163.0,163.0,103.0,12.7,0.3,5.7,1.6,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Chennai,Tamil Nadu,"Kodungaiyur, Chennai, Chennai, India",13.0827,80.2707,159.0,159.0,103.0,5.1,12.0,10.0,2.0,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Coimbatore,Tamil Nadu,"SIDCO Kurichi, Coimbatore, India",11.0168,76.9558,152.0,152.0,57.0,8.3,8.0,13.2,6.0,Moderate,2026-12-22 23:00:00,2026-12-22 22:07:30
-Dehradun,Uttarakhand,"Doon University, Dehradun, India",30.3165,78.0322,140.0,140.0,56.0,6.8,4.1,9.6,1.3,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Gurugram,Haryana,"Sector-51, Gurugram, India",28.4595,77.0266,330.0,274.0,330.0,16.0,6.4,16.0,3.1,Very Poor,2026-12-22 23:00:00,2026-12-22 22:07:30
-Guwahati,Assam,"Pan Bazaar, Guwahati, India",26.1445,91.7362,220.0,220.0,174.0,0.7,4.4,4.6,28.7,Poor,2026-12-22 21:00:00,2026-12-22 22:07:30
-Hyderabad,Telangana,"Sanathnagar, Hyderabad, India",17.385,78.4867,165.0,165.0,71.0,4.5,6.7,13.2,1.4,Moderate,2026-12-22 23:00:00,2026-12-22 22:07:30
-Indore,Madhya Pradesh,"Sector-2 Industrial Area, Pithampur, India",22.7196,75.8577,158.0,158.0,114.0,16.8,9.5,13.2,22.8,Moderate,2026-12-22 23:00:00,2026-12-22 22:07:30
-Jaipur,Rajasthan,"Shastri Nagar, Jaipur, India",26.9124,75.7873,221.0,221.0,153.0,41.1,23.4,5.5,10.1,Poor,2026-12-22 23:00:00,2026-12-22 22:07:30
-Kanpur,Uttar Pradesh,"Nehru Nagar, Kanpur, India",26.4499,80.3319,222.0,222.0,151.0,19.9,0.9,3.0,1.0,Poor,2026-12-23 00:00:00,2026-12-22 22:07:30
-Kolkata,West Bengal,"Fort William, Kolkata, India",22.5726,88.3639,190.0,190.0,159.0,23.7,5.6,23.0,17.6,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Lucknow,Uttar Pradesh,"Lalbagh, West Lucknow, Lucknow, India",26.8467,80.9462,424.0,177.0,424.0,18.3,8.0,6.0,4.3,Severe,2026-12-23 00:00:00,2026-12-22 22:07:30
-Mumbai,Maharashtra,"Siddharth Nagar-Worli, Mumbai, India",19.076,72.8777,187.0,187.0,131.0,37.2,4.9,5.5,3.3,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Nagpur,Maharashtra,"Civil Lines, Nagpur, India",21.1458,79.0882,180.0,180.0,154.0,11.4,2.1,13.2,15.8,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,282.0,282.0,170.0,23.9,1.6,20.2,15.7,Poor,2026-12-23 03:00:00,2026-12-22 22:07:30
-Noida,Uttar Pradesh,"Sector - 62, Noida, UP, India",28.5355,77.391,285.0,285.0,188.0,16.7,3.5,17.2,3.7,Poor,2026-12-22 23:00:00,2026-12-22 22:07:30
-Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,63.0,63.0,41.0,10.5,10.6,13.2,1.6,Satisfactory,2026-12-22 23:00:00,2026-12-22 22:07:30
-Patna,Bihar,"Rajbansi Nagar, Patna, India",25.5941,85.1376,273.0,273.0,137.0,16.3,1.0,6.9,6.1,Poor,2026-12-23 00:00:00,2026-12-22 22:07:30
-Pune,Maharashtra,"Mahape, Navi Mumbai, India",18.5204,73.8567,131.0,99.0,131.0,16.0,4.1,5.5,1.3,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Ranchi,Jharkhand,"SFTI Kusdihra, Gaya, India",23.3441,85.3096,155.0,155.0,93.0,13.3,8.1,7.1,4.8,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
-Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,97.0,97.0,55.0,6.4,17.0,5.7,9.9,Satisfactory,2026-12-23 00:00:00,2026-12-22 22:07:30
-Surat,Gujarat,"GIDC, Ankleshwar, India",21.1702,72.8311,183.0,183.0,145.0,29.4,18.6,5.5,3.9,Moderate,2026-12-22 23:00:00,2026-12-22 22:07:30
-Thiruvananthapuram,Kerala,"Plammoodu, Thiruvananthapuram, India",8.5241,76.9366,97.0,97.0,80.0,1.9,9.5,13.2,4.7,Satisfactory,2026-12-23 00:00:00,2026-12-22 22:07:30
-Varanasi,Uttar Pradesh,"Maldahiya, Varanasi, India",25.3176,82.9739,286.0,204.0,286.0,5.4,3.3,19.4,11.9,Poor,2026-12-23 00:00:00,2026-12-22 22:07:30
-Visakhapatnam,Andhra Pradesh,"GVM Corporation, Visakhapatnam, India",17.6868,83.2185,175.0,175.0,134.0,44.3,24.0,2.1,13.4,Moderate,2026-12-23 00:00:00,2026-12-22 22:07:30
+Agra,Uttar Pradesh,"Sanjay Palace, Agra, India",27.1767,78.0081,180.0,180.0,95.0,9.1,1.4,13.2,6.8,Moderate,2026-12-23 04:00:00,2026-12-23 02:32:17
+Ahmedabad,Gujarat,"Maninagar, Ahmedabad, India",23.0225,72.5714,167.0,167.0,97.0,9.2,7.3,5.5,21.4,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Bengaluru,Karnataka,"Jayanagar 5th Block, Bengaluru, India",12.9716,77.5946,164.0,164.0,73.0,4.7,22.3,13.2,11.1,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Bhopal,Madhya Pradesh,"Paryavaran Parisar, Bhopal, India",23.2599,77.4126,151.0,151.0,67.0,15.1,1.3,13.2,0.7,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Bhubaneswar,Odisha,"Talcher Coalfields, Talcher, India",20.2961,85.8245,192.0,192.0,150.0,24.0,11.3,5.5,16.5,Moderate,2026-12-23 04:00:00,2026-12-23 02:32:17
+Chandigarh,Chandigarh,"Sector-25, Chandigarh, India",30.7333,76.7794,116.0,116.0,50.0,8.6,0.2,5.7,2.4,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Chennai,Tamil Nadu,"Kodungaiyur, Chennai, Chennai, India",13.0827,80.2707,165.0,165.0,92.0,5.3,11.8,10.0,2.6,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Coimbatore,Tamil Nadu,"SIDCO Kurichi, Coimbatore, India",11.0168,76.9558,8.0,157.0,59.0,8.4,7.9,13.2,6.2,Good,2026-12-23 05:00:00,2026-12-23 02:32:17
+Dehradun,Uttarakhand,"Doon University, Dehradun, India",30.3165,78.0322,96.0,96.0,43.0,4.2,5.1,9.6,1.0,Satisfactory,2026-12-23 05:00:00,2026-12-23 02:32:17
+Gurugram,Haryana,"Sector-51, Gurugram, India",28.4595,77.0266,173.0,173.0,121.0,15.3,4.8,16.0,3.0,Moderate,2026-12-23 04:00:00,2026-12-23 02:32:17
+Guwahati,Assam,"Pan Bazaar, Guwahati, India",26.1445,91.7362,175.0,175.0,115.0,0.6,4.4,4.6,26.4,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Hyderabad,Telangana,"Sanathnagar, Hyderabad, India",17.385,78.4867,166.0,166.0,71.0,4.4,6.9,13.2,1.2,Moderate,2026-12-23 00:00:00,2026-12-23 02:32:17
+Indore,Madhya Pradesh,"Chhoti Gwaltoli, Indore, India",22.7196,75.8577,127.0,127.0,97.0,43.4,6.3,13.2,2.8,Moderate,2026-12-23 03:00:00,2026-12-23 02:32:17
+Jaipur,Rajasthan,"Adarsh Nagar, Jaipur, India",26.9124,75.7873,174.0,174.0,91.0,19.9,12.3,5.5,9.1,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Kanpur,Uttar Pradesh,"Nehru Nagar, Kanpur, India",26.4499,80.3319,163.0,163.0,83.0,20.1,0.9,3.0,4.4,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Kolkata,West Bengal,"Bidhannagar, Kolkata, India",22.5726,88.3639,191.0,191.0,151.0,4.1,5.4,23.0,2.5,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Lucknow,Uttar Pradesh,"Lalbagh, West Lucknow, Lucknow, India",26.8467,80.9462,201.0,201.0,122.0,17.1,6.2,6.0,4.1,Poor,2026-12-23 05:00:00,2026-12-23 02:32:17
+Mumbai,Maharashtra,"Siddharth Nagar-Worli, Mumbai, India",19.076,72.8777,182.0,182.0,137.0,40.8,2.1,5.5,3.3,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Nagpur,Maharashtra,"Civil Lines, Nagpur, India",21.1458,79.0882,175.0,175.0,94.0,16.6,1.8,13.2,9.6,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,272.0,272.0,161.0,23.9,1.6,19.9,13.0,Poor,2026-12-23 07:00:00,2026-12-23 02:32:17
+Noida,Uttar Pradesh,"Sector - 62, Noida, UP, India",28.5355,77.391,316.0,316.0,196.0,7.1,3.4,17.2,3.7,Very Poor,2026-12-23 04:00:00,2026-12-23 02:32:17
+Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,63.0,63.0,41.0,10.5,10.5,13.2,1.6,Satisfactory,2026-12-23 04:00:00,2026-12-23 02:32:17
+Patna,Bihar,"Muradpur, Patna, India",25.5941,85.1376,266.0,182.0,266.0,4.5,2.0,6.9,4.3,Poor,2026-12-23 05:00:00,2026-12-23 02:32:17
+Pune,Maharashtra,"Mahape, Navi Mumbai, India",18.5204,73.8567,127.0,92.0,127.0,16.0,4.0,5.5,1.3,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Ranchi,Jharkhand,"Tata Stadium, Jorapokhar, India",23.3441,85.3096,3.0,116.0,57.0,2.9,2.6,7.1,8.5,Good,2026-12-23 04:00:00,2026-12-23 02:32:17
+Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,156.0,156.0,68.0,8.9,13.5,5.7,34.6,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Surat,Gujarat,"GIDC, Ankleshwar, India",21.1702,72.8311,174.0,174.0,120.0,15.3,18.0,5.5,2.4,Moderate,2026-12-23 04:00:00,2026-12-23 02:32:17
+Thiruvananthapuram,Kerala,"Plammoodu, Thiruvananthapuram, India",8.5241,76.9366,75.0,75.0,62.0,1.6,12.4,13.2,6.3,Satisfactory,2026-12-23 05:00:00,2026-12-23 02:32:17
+Varanasi,Uttar Pradesh,"Maldahiya, Varanasi, India",25.3176,82.9739,170.0,170.0,128.0,5.3,3.3,19.4,12.0,Moderate,2026-12-23 05:00:00,2026-12-23 02:32:17
+Visakhapatnam,Andhra Pradesh,"GVM Corporation, Visakhapatnam, India",17.6868,83.2185,312.0,187.0,312.0,77.7,0.6,2.1,2.3,Very Poor,2026-12-23 05:00:00,2026-12-23 02:32:17
