@@ -26653,3 +26653,33 @@ id,city,state,station,latitude,longitude,aqi,pm25,pm10,no2,o3,co,so2,last_update
 29161,Guwahati,Assam,"Pan Bazaar, Guwahati, India",26.1445,91.7362,175.0,175.0,115.0,0.6,4.4,,26.4,2026-12-23 05:00:00,2026-12-23 02:32:17,Moderate
 29162,Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,156.0,156.0,68.0,8.9,13.5,,34.6,2026-12-23 05:00:00,2026-12-23 02:32:17,Moderate
 29163,Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,63.0,63.0,41.0,10.5,10.5,,1.6,2026-12-23 04:00:00,2026-12-23 02:32:17,Satisfactory
+29164,New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,223.0,223.0,161.0,18.5,26.0,5.5,26.0,2026-12-23 15:00:00,2026-12-23 10:20:36,Poor
+29165,Gurugram,Haryana,"Sector-51, Gurugram, India",28.4595,77.0266,210.0,210.0,183.0,11.7,20.5,,2.9,2026-12-23 12:00:00,2026-12-23 10:20:36,Poor
+29166,Noida,Uttar Pradesh,"Sector - 62, Noida, UP, India",28.5355,77.391,194.0,187.0,194.0,14.5,8.4,,,2026-12-23 12:00:00,2026-12-23 10:20:36,Moderate
+29167,Lucknow,Uttar Pradesh,"Lalbagh, West Lucknow, Lucknow, India",26.8467,80.9462,185.0,185.0,100.0,16.6,8.3,,4.1,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29168,Kanpur,Uttar Pradesh,"Nehru Nagar, Kanpur, India",26.4499,80.3319,151.0,151.0,66.0,18.1,3.0,,4.0,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29169,Patna,Bihar,"Muradpur, Patna, India",25.5941,85.1376,191.0,191.0,178.0,4.5,29.4,,5.3,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29170,Varanasi,Uttar Pradesh,"Maldahiya, Varanasi, India",25.3176,82.9739,165.0,165.0,131.0,5.4,3.2,,12.0,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29171,Agra,Uttar Pradesh,"Sanjay Palace, Agra, India",27.1767,78.0081,183.0,183.0,109.0,4.9,2.1,,8.3,2026-12-23 12:00:00,2026-12-23 10:20:36,Moderate
+29172,Chandigarh,Chandigarh,"Sector 22, Chandigarh, India",30.7333,76.7794,154.0,154.0,74.0,14.6,34.5,,3.1,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29173,Jaipur,Rajasthan,"Adarsh Nagar, Jaipur, India",26.9124,75.7873,181.0,181.0,106.0,8.9,29.3,,9.9,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29174,Mumbai,Maharashtra,"Siddharth Nagar-Worli, Mumbai, India",19.076,72.8777,187.0,187.0,136.0,26.9,17.2,,,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29175,Ahmedabad,Gujarat,"Chandkheda, Ahmedabad, India",23.0225,72.5714,157.0,157.0,104.0,7.1,11.2,,6.3,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29176,Pune,Maharashtra,"Khadakpada, Kalyan, India",18.5204,73.8567,163.0,163.0,101.0,13.5,3.3,,0.1,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29177,Surat,Gujarat,"GIDC, Ankleshwar, India",21.1702,72.8311,178.0,178.0,129.0,11.0,19.4,,2.6,2026-12-23 12:00:00,2026-12-23 10:20:36,Moderate
+29178,Indore,Madhya Pradesh,"Chhoti Gwaltoli, Indore, India",22.7196,75.8577,78.0,78.0,71.0,14.0,24.6,,7.1,2026-12-23 13:00:00,2026-12-23 10:20:36,Satisfactory
+29179,Nagpur,Maharashtra,"Civil Lines, Nagpur, India",21.1458,79.0882,166.0,166.0,104.0,5.8,34.9,,12.3,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29180,Bhopal,Madhya Pradesh,"T T Nagar, Bhopal, India",23.2599,77.4126,104.0,104.0,69.0,10.1,50.0,,19.2,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29181,Bengaluru,Karnataka,"Jayanagar 5th Block, Bengaluru, India",12.9716,77.5946,160.0,160.0,153.0,10.8,14.2,,6.7,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29182,Hyderabad,Telangana,"Somajiguda, Hyderabad, India",17.385,78.4867,154.0,154.0,67.0,8.8,12.9,,6.5,2026-12-23 12:00:00,2026-12-23 10:20:36,Moderate
+29183,Chennai,Tamil Nadu,"Kodungaiyur, Chennai, Chennai, India",13.0827,80.2707,156.0,156.0,85.0,4.9,12.8,,2.6,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29184,Visakhapatnam,Andhra Pradesh,"GVM Corporation, Visakhapatnam, India",17.6868,83.2185,162.0,162.0,110.0,14.3,40.7,,17.3,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29185,Dehradun,Uttarakhand,"Doon University, Dehradun, India",30.3165,78.0322,98.0,98.0,67.0,5.7,16.5,,0.9,2026-12-23 13:00:00,2026-12-23 10:20:36,Satisfactory
+29186,Coimbatore,Tamil Nadu,"SIDCO Kurichi, Coimbatore, India",11.0168,76.9558,104.0,104.0,49.0,8.6,8.0,,6.5,2026-12-23 12:00:00,2026-12-23 10:20:36,Moderate
+29187,Thiruvananthapuram,Kerala,"Plammoodu, Thiruvananthapuram, India",8.5241,76.9366,81.0,81.0,67.0,1.8,7.8,,8.0,2026-12-23 13:00:00,2026-12-23 10:20:36,Satisfactory
+29188,Kolkata,West Bengal,"Fort William, Kolkata, India",22.5726,88.3639,167.0,167.0,111.0,14.7,16.3,,7.9,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29189,Ranchi,Jharkhand,"Tata Stadium, Jorapokhar, India",23.3441,85.3096,4.0,116.0,57.0,3.0,3.7,,8.5,2026-12-23 12:00:00,2026-12-23 10:20:36,Good
+29190,Bhubaneswar,Odisha,"Talcher Coalfields, Talcher, India",20.2961,85.8245,198.0,198.0,142.0,14.9,11.1,,19.1,2026-12-23 12:00:00,2026-12-23 10:20:36,Moderate
+29191,Guwahati,Assam,"Railway Colony, Guwahati, India",26.1445,91.7362,152.0,152.0,59.0,,8.0,,8.5,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29192,Shimla,Himachal Pradesh,"HIMUDA Complex Phase-1, Baddi, India",31.1048,77.1734,129.0,129.0,73.0,4.5,37.0,,12.9,2026-12-23 13:00:00,2026-12-23 10:20:36,Moderate
+29193,Ooty,Tamil Nadu,"Urban, Chamarajanagar, India",11.4102,76.695,43.0,43.0,28.0,5.5,11.9,,1.1,2026-12-23 12:00:00,2026-12-23 10:20:36,Good
