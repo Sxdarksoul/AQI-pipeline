@@ -1,31 +1,31 @@
 city,state,station,latitude,longitude,CITY_AQI,pm25,pm10,no2,o3,co,so2,HEALTH_RISK_TIER,last_update,fetched_at
-Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,281.0,281.0,238.0,13.1,2.9,8.4,4.4,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
+Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
+Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,200.0,200.0,139.0,14.1,12.7,7.5,5.7,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
+Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
+Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
 Bhubaneswar,Odisha,"Talcher Coalfields, Talcher, India",20.2961,85.8245,181.0,181.0,150.0,16.6,11.6,5.5,19.0,Moderate,2026-12-23 17:00:00,2026-12-23 17:56:48
-Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,278.0,278.0,228.0,19.2,3.3,10.0,2.8,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
+Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,374.0,372.0,374.0,23.2,8.6,14.7,3.3,Very Poor,2026-12-24 16:00:00,2026-12-24 11:39:12
 Chennai,Tamil Nadu,"Kodungaiyur, Chennai, Chennai, India",13.0827,80.2707,160.0,160.0,120.0,5.1,12.4,10.0,2.0,Moderate,2026-12-23 17:00:00,2026-12-23 17:56:48
-Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,217.0,217.0,167.0,6.1,1.4,10.9,0.4,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,332.0,332.0,259.0,24.3,3.8,22.6,2.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,70.0,70.0,31.0,32.5,11.4,8.2,4.1,Satisfactory,2026-12-24 11:00:00,2026-12-24 03:25:29
-Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,281.0,281.0,238.0,13.1,2.9,8.4,4.4,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
+Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
+Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,304.0,266.0,304.0,11.6,3.9,6.4,1.3,Very Poor,2026-12-24 17:00:00,2026-12-24 11:39:12
+Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,183.0,183.0,131.0,21.9,13.2,15.4,7.9,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
+Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,39.0,13.0,10.0,1.9,39.4,1.0,3.1,Good,2026-12-24 19:00:00,2026-12-24 11:39:12
+Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
+Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
+Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,200.0,200.0,139.0,14.1,12.7,7.5,5.7,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
 Kanpur,Uttar Pradesh,"Nehru Nagar, Kanpur, India",26.4499,80.3319,100.0,100.0,49.0,18.6,0.9,3.0,4.4,Satisfactory,2026-12-23 17:00:00,2026-12-23 17:56:48
 Kolkata,West Bengal,"Ballygunge, Kolkata, India",22.5726,88.3639,181.0,181.0,134.0,32.0,8.6,23.0,5.0,Moderate,2026-12-23 17:00:00,2026-12-23 17:56:48
 Lucknow,Uttar Pradesh,"Lalbagh, West Lucknow, Lucknow, India",26.8467,80.9462,180.0,180.0,79.0,16.5,6.0,6.0,4.2,Moderate,2026-12-23 16:00:00,2026-12-23 17:56:48
-Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,281.0,281.0,238.0,13.1,2.9,8.4,4.4,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,374.0,374.0,324.0,18.5,2.7,7.3,21.6,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,351.0,351.0,278.0,13.2,1.5,15.0,5.0,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
+Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,200.0,200.0,139.0,14.1,12.7,7.5,5.7,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
+Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
+New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,183.0,183.0,99.0,22.5,19.5,10.4,30.1,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
+Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,203.0,203.0,139.0,8.2,13.5,8.9,7.2,Poor,2026-12-24 16:00:00,2026-12-24 11:39:12
+Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
 Patna,Bihar,"Muradpur, Patna, India",25.5941,85.1376,188.0,188.0,126.0,4.7,37.8,6.9,4.5,Moderate,2026-12-23 17:00:00,2026-12-23 17:56:48
-Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,281.0,281.0,238.0,13.1,2.9,8.4,4.4,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
+Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,200.0,200.0,139.0,14.1,12.7,7.5,5.7,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
 Ranchi,Jharkhand,"Tata Stadium, Jorapokhar, India",23.3441,85.3096,4.0,116.0,57.0,2.9,3.8,7.1,8.5,Good,2026-12-23 16:00:00,2026-12-23 17:56:48
-Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,278.0,278.0,228.0,19.2,3.3,10.0,2.8,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,281.0,281.0,238.0,13.1,2.9,8.4,4.4,Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
-Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,332.0,332.0,257.0,12.6,1.8,16.9,3.3,Very Poor,2026-12-24 08:00:00,2026-12-24 03:25:29
+Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,374.0,372.0,374.0,23.2,8.6,14.7,3.3,Very Poor,2026-12-24 16:00:00,2026-12-24 11:39:12
+Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,200.0,200.0,139.0,14.1,12.7,7.5,5.7,Moderate,2026-12-24 16:00:00,2026-12-24 11:39:12
+Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,198.0,198.0,136.0,11.4,11.3,11.2,6.9,Moderate,2026-12-24 17:00:00,2026-12-24 11:39:12
 Varanasi,Uttar Pradesh,"Maldahiya, Varanasi, India",25.3176,82.9739,152.0,152.0,98.0,5.3,3.3,19.4,12.1,Moderate,2026-12-23 17:00:00,2026-12-23 17:56:48
 Visakhapatnam,Andhra Pradesh,"GVM Corporation, Visakhapatnam, India",17.6868,83.2185,164.0,164.0,106.0,16.4,40.3,2.1,20.6,Moderate,2026-12-23 17:00:00,2026-12-23 17:56:48
