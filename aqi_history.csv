@@ -27432,3 +27432,22 @@ id,city,state,station,latitude,longitude,aqi,pm25,pm10,no2,o3,co,so2,last_update
 29960,Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,38.0,38.0,14.0,7.8,26.4,1.9,4.1,2026-12-31 14:00:00,2026-12-31 06:42:20,Good
 29961,Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,197.0,197.0,136.0,17.9,5.4,8.4,2.5,2026-12-31 12:00:00,2026-12-31 06:42:20,Moderate
 29962,Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,202.0,202.0,143.0,14.4,16.6,8.8,5.8,2026-12-31 12:00:00,2026-12-31 06:42:20,Poor
+29963,New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,199.0,199.0,128.0,24.9,3.9,20.8,20.8,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29964,Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,239.0,239.0,216.0,37.2,0.2,23.8,4.8,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29965,Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,262.0,262.0,187.0,23.2,0.9,19.2,5.5,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29966,Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29967,Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,202.0,202.0,163.0,19.6,2.9,13.4,3.4,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29968,Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,182.0,182.0,116.0,9.2,0.5,5.2,6.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29969,Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,182.0,182.0,116.0,9.2,0.5,5.2,6.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29970,Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,182.0,182.0,116.0,9.2,0.5,5.2,6.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29971,Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,182.0,182.0,116.0,9.2,0.5,5.2,6.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29972,Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,182.0,182.0,116.0,9.2,0.5,5.2,6.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29973,Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29974,Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29975,Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29976,Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,187.0,187.0,151.0,9.8,1.5,7.3,1.5,2026-12-31 20:00:00,2026-12-31 15:24:42,Moderate
+29977,Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29978,Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29979,Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,33.0,25.0,11.0,3.2,32.9,1.9,2.6,2026-12-31 22:00:00,2026-12-31 15:24:42,Good
+29980,Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,202.0,202.0,163.0,19.6,2.9,13.4,3.4,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
+29981,Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,262.0,262.0,189.0,34.7,1.9,16.1,5.2,2026-12-31 20:00:00,2026-12-31 15:24:42,Poor
