@@ -27519,3 +27519,33 @@ id,city,state,station,latitude,longitude,aqi,pm25,pm10,no2,o3,co,so2,last_update
 30047,Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,37.0,13.0,6.0,2.8,37.0,1.9,2.1,2027-01-01 18:00:00,2027-01-01 11:20:12,Good
 30048,Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,169.0,169.0,110.0,18.4,12.3,9.3,2.4,2027-01-01 16:00:00,2027-01-01 11:20:12,Moderate
 30049,Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,184.0,184.0,121.0,9.9,30.3,6.9,7.0,2027-01-01 16:00:00,2027-01-01 11:20:12,Moderate
+30050,New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,269.0,269.0,167.0,24.0,0.3,27.5,19.4,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30051,Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,244.0,244.0,172.0,30.6,0.3,14.8,4.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30052,Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,254.0,254.0,160.0,23.0,1.1,10.6,4.3,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30053,Lucknow,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.8467,80.9462,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30054,Kanpur,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.4499,80.3319,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30055,Patna,Bihar,"District radiation station, Lhasa (拉萨区辐射站)",25.5941,85.1376,68.0,68.0,23.0,18.3,12.6,10.0,3.1,2027-01-02 03:00:00,2027-01-01 19:58:25,Satisfactory
+30056,Varanasi,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",25.3176,82.9739,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30057,Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30058,Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,187.0,187.0,123.0,16.7,4.0,9.7,1.9,2027-01-02 01:00:00,2027-01-01 19:58:25,Moderate
+30059,Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,201.0,201.0,128.0,12.0,10.7,7.9,6.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30060,Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,201.0,201.0,128.0,12.0,10.7,7.9,6.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30061,Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,201.0,201.0,128.0,12.0,10.7,7.9,6.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30062,Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,201.0,201.0,128.0,12.0,10.7,7.9,6.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30063,Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,201.0,201.0,128.0,12.0,10.7,7.9,6.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30064,Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30065,Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30066,Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30067,Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30068,Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30069,Chennai,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",13.0827,80.2707,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30070,Visakhapatnam,Andhra Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.6868,83.2185,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30071,Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,188.0,188.0,147.0,8.4,1.7,5.5,1.2,2027-01-02 01:00:00,2027-01-01 19:58:25,Moderate
+30072,Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30073,Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
+30074,Kolkata,West Bengal,"District radiation station, Lhasa (拉萨区辐射站)",22.5726,88.3639,68.0,68.0,23.0,18.3,12.6,10.0,3.1,2027-01-02 03:00:00,2027-01-01 19:58:25,Satisfactory
+30075,Ranchi,Jharkhand,"District radiation station, Lhasa (拉萨区辐射站)",23.3441,85.3096,68.0,68.0,23.0,18.3,12.6,10.0,3.1,2027-01-02 03:00:00,2027-01-01 19:58:25,Satisfactory
+30076,Bhubaneswar,Odisha,"District radiation station, Lhasa (拉萨区辐射站)",20.2961,85.8245,68.0,68.0,23.0,18.3,12.6,10.0,3.1,2027-01-02 03:00:00,2027-01-01 19:58:25,Satisfactory
+30077,Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,70.0,70.0,29.0,14.7,17.5,5.5,2.6,2027-01-02 03:00:00,2027-01-01 19:58:25,Satisfactory
+30078,Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,187.0,187.0,123.0,16.7,4.0,9.7,1.9,2027-01-02 01:00:00,2027-01-01 19:58:25,Moderate
+30079,Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,218.0,218.0,152.0,16.3,9.6,9.1,4.7,2027-01-02 01:00:00,2027-01-01 19:58:25,Poor
