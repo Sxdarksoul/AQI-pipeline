@@ -1,31 +1,31 @@
 city,state,station,latitude,longitude,CITY_AQI,pm25,pm10,no2,o3,co,so2,HEALTH_RISK_TIER,last_update,fetched_at
-Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,178.0,178.0,113.0,7.5,19.1,6.6,6.6,Moderate,2027-01-02 11:00:00,2027-01-02 07:52:16
-Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Bhubaneswar,Odisha,"District radiation station, Lhasa (拉萨区辐射站)",20.2961,85.8245,36.0,13.0,13.0,6.4,35.8,3.7,3.6,Good,2027-01-02 15:00:00,2027-01-02 07:52:16
-Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,251.0,251.0,167.0,20.3,4.7,11.8,2.2,Poor,2027-01-02 10:00:00,2027-01-02 07:52:16
-Chennai,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",13.0827,80.2707,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,193.0,193.0,152.0,5.2,4.8,5.8,1.9,Moderate,2027-01-02 12:00:00,2027-01-02 07:52:16
-Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,211.0,211.0,176.0,22.3,10.0,12.5,4.7,Poor,2027-01-02 11:00:00,2027-01-02 07:52:16
-Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,36.0,13.0,8.0,5.1,36.2,1.9,3.1,Good,2027-01-02 15:00:00,2027-01-02 07:52:16
-Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,178.0,178.0,113.0,7.5,19.1,6.6,6.6,Moderate,2027-01-02 11:00:00,2027-01-02 07:52:16
-Kanpur,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.4499,80.3319,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Kolkata,West Bengal,"District radiation station, Lhasa (拉萨区辐射站)",22.5726,88.3639,36.0,13.0,13.0,6.4,35.8,3.7,3.6,Good,2027-01-02 15:00:00,2027-01-02 07:52:16
-Lucknow,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.8467,80.9462,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,178.0,178.0,113.0,7.5,19.1,6.6,6.6,Moderate,2027-01-02 11:00:00,2027-01-02 07:52:16
-Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,235.0,235.0,158.0,20.5,17.3,19.7,24.1,Poor,2027-01-02 11:00:00,2027-01-02 07:52:16
-Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,208.0,208.0,141.0,15.8,7.8,8.6,6.8,Poor,2027-01-02 10:00:00,2027-01-02 07:52:16
-Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Patna,Bihar,"District radiation station, Lhasa (拉萨区辐射站)",25.5941,85.1376,36.0,13.0,13.0,6.4,35.8,3.7,3.6,Good,2027-01-02 15:00:00,2027-01-02 07:52:16
-Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,178.0,178.0,113.0,7.5,19.1,6.6,6.6,Moderate,2027-01-02 11:00:00,2027-01-02 07:52:16
-Ranchi,Jharkhand,"District radiation station, Lhasa (拉萨区辐射站)",23.3441,85.3096,36.0,13.0,13.0,6.4,35.8,3.7,3.6,Good,2027-01-02 15:00:00,2027-01-02 07:52:16
-Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,251.0,251.0,167.0,20.3,4.7,11.8,2.2,Poor,2027-01-02 10:00:00,2027-01-02 07:52:16
-Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,178.0,178.0,113.0,7.5,19.1,6.6,6.6,Moderate,2027-01-02 11:00:00,2027-01-02 07:52:16
-Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Varanasi,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",25.3176,82.9739,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
-Visakhapatnam,Andhra Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.6868,83.2185,195.0,195.0,141.0,8.9,30.5,7.6,6.5,Moderate,2027-01-02 13:00:00,2027-01-02 07:52:16
+Agra,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",27.1767,78.0081,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Ahmedabad,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",23.0225,72.5714,195.0,195.0,121.0,12.6,7.6,2.8,6.3,Moderate,2027-01-02 20:00:00,2027-01-02 15:26:50
+Bengaluru,Karnataka,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",12.9716,77.5946,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Bhopal,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",23.2599,77.4126,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Bhubaneswar,Odisha,"District radiation station, Lhasa (拉萨区辐射站)",20.2961,85.8245,153.0,153.0,63.0,33.0,12.6,14.5,4.6,Moderate,2027-01-02 23:00:00,2027-01-02 15:26:50
+Chandigarh,Chandigarh,"Narela, Delhi, Delhi, India",30.7333,76.7794,220.0,220.0,157.0,21.7,4.6,14.3,2.4,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Chennai,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",13.0827,80.2707,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Coimbatore,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.0168,76.9558,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Dehradun,Uttarakhand,"Alipur, Delhi, Delhi, India",30.3165,78.0322,198.0,198.0,167.0,8.6,2.1,7.3,1.5,Moderate,2027-01-02 20:00:00,2027-01-02 15:26:50
+Gurugram,Haryana,"National Institute of Malaria Research, Sector 8, Dwarka, Delhi, Delhi, India",28.4595,77.0266,235.0,235.0,176.0,37.0,1.7,22.2,4.2,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Guwahati,Assam,"Lhasa Railway Station, Lhasa (拉萨拉萨火车站)",26.1445,91.7362,76.0,76.0,26.0,28.8,11.4,10.0,3.6,Satisfactory,2027-01-02 23:00:00,2027-01-02 15:26:50
+Hyderabad,Telangana,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.385,78.4867,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Indore,Madhya Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",22.7196,75.8577,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Jaipur,Rajasthan,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",26.9124,75.7873,195.0,195.0,121.0,12.6,7.6,2.8,6.3,Moderate,2027-01-02 20:00:00,2027-01-02 15:26:50
+Kanpur,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.4499,80.3319,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Kolkata,West Bengal,"District radiation station, Lhasa (拉萨区辐射站)",22.5726,88.3639,153.0,153.0,63.0,33.0,12.6,14.5,4.6,Moderate,2027-01-02 23:00:00,2027-01-02 15:26:50
+Lucknow,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",26.8467,80.9462,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Mumbai,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",19.076,72.8777,195.0,195.0,121.0,12.6,7.6,2.8,6.3,Moderate,2027-01-02 20:00:00,2027-01-02 15:26:50
+Nagpur,Maharashtra,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",21.1458,79.0882,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+New Delhi,Delhi,"Mandir Marg, Delhi, Delhi, India",28.6139,77.209,258.0,258.0,168.0,31.2,2.0,29.9,16.8,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Noida,Uttar Pradesh,"DITE Okhla, Delhi, Delhi, India",28.5355,77.391,238.0,238.0,160.0,22.8,3.0,14.1,5.1,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Ooty,Tamil Nadu,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",11.4102,76.695,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Patna,Bihar,"District radiation station, Lhasa (拉萨区辐射站)",25.5941,85.1376,153.0,153.0,63.0,33.0,12.6,14.5,4.6,Moderate,2027-01-02 23:00:00,2027-01-02 15:26:50
+Pune,Maharashtra,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",18.5204,73.8567,195.0,195.0,121.0,12.6,7.6,2.8,6.3,Moderate,2027-01-02 20:00:00,2027-01-02 15:26:50
+Ranchi,Jharkhand,"District radiation station, Lhasa (拉萨区辐射站)",23.3441,85.3096,153.0,153.0,63.0,33.0,12.6,14.5,4.6,Moderate,2027-01-02 23:00:00,2027-01-02 15:26:50
+Shimla,Himachal Pradesh,"Narela, Delhi, Delhi, India",31.1048,77.1734,220.0,220.0,157.0,21.7,4.6,14.3,2.4,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Surat,Gujarat,"Bramprakash Ayurvedic Hospital, Najafgarh, Delhi, Delhi, India",21.1702,72.8311,195.0,195.0,121.0,12.6,7.6,2.8,6.3,Moderate,2027-01-02 20:00:00,2027-01-02 15:26:50
+Thiruvananthapuram,Kerala,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",8.5241,76.9366,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Varanasi,Uttar Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",25.3176,82.9739,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
+Visakhapatnam,Andhra Pradesh,"Dr. Karni Singh Shooting Range, Delhi, Delhi, India",17.6868,83.2185,233.0,233.0,168.0,20.9,10.2,11.8,5.0,Poor,2027-01-02 20:00:00,2027-01-02 15:26:50
